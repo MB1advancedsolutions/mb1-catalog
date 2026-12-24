@@ -31,3 +31,6 @@ header{background:var(--coast)}
 .modalTotal{font-size:22px}
 @media(max-width:920px){.collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.collection-grid{grid-template-columns:1fr}.collection-card{min-height:auto;padding:20px}.seasonal-hero{border-radius:13px;padding:32px 22px}.seasonal-hero p{font-size:15px}.seasonal-notice{padding:10px 14px;font-size:13px}.seasonal-actions a{width:100%}.collection-heading,.sign-intro h2{font-size:26px}}
+
+/* Introductory starting prices */
+.collection-note{color:#536564;line-height:1.55;margin:0 0 18px;max-width:840px}.collection-price{font:700 22px/1.2 Arial,sans-serif;color:var(--coast);margin:0 0 7px}.collection-option{display:block;font-size:14px;line-height:1.4;color:#405e58;margin:0 0 17px;min-height:39px}.collection-option[href]{color:var(--sea);text-decoration:underline;text-underline-offset:2px}.collection-card .collection-action{margin-top:auto}
