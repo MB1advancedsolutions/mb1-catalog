@@ -1,0 +1,33 @@
+
+/* MB1 seasonal storefront, winter 2026–spring 2027 */
+:root{--coast:#163d43;--sea:#216f70;--sand:#f5efe5;--cream:#faf9f6}
+body{background:var(--cream)}
+header{background:var(--coast)}
+.brand a{color:inherit;text-decoration:none}
+.seasonal-notice{padding:12px 24px;background:#e2efea;border-bottom:1px solid #c5dbd4;color:#153e3d;text-align:center;font-size:14px;line-height:1.5}
+.seasonal-notice strong{font-weight:700}
+.seasonal-hero{border:0;border-radius:20px;background:linear-gradient(110deg,#123f46,#247574);color:white;padding:clamp(30px,5vw,66px);margin-bottom:26px}
+.seasonal-hero h1{font-family:Georgia,serif;font-size:clamp(36px,5vw,64px);line-height:1.06;max-width:750px;margin:0 0 18px;font-weight:400;letter-spacing:-.03em}
+.seasonal-hero p{max-width:690px;line-height:1.65;color:#edf7f3;font-size:17px;margin:0}
+.seasonal-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.seasonal-actions a,.collection-action{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;min-height:44px}
+.seasonal-primary{background:#fff;color:var(--coast)}
+.seasonal-secondary{background:transparent;color:#fff;border:1px solid #c8dddc}
+.collection-area{margin:28px 0 36px}
+.collection-heading{font:400 30px Georgia,serif;color:var(--coast);margin:0 0 15px}
+.collection-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.collection-card{min-height:190px;border-radius:15px;border:1px solid #d9e2de;padding:24px;display:flex;flex-direction:column;background:#fff}
+.collection-card:nth-child(2n){background:#f0f6f3}
+.collection-card:last-child{background:#f4eee4}
+.collection-card h3{font:400 24px Georgia,serif;margin:0 0 10px;color:var(--coast);line-height:1.15}
+.collection-card p{margin:0 0 18px;color:#536564;line-height:1.5;flex:1}
+.collection-action{align-self:flex-start;color:#fff;background:var(--sea)}
+.collection-action:hover{background:#154f50}
+.sign-intro{border:1px solid #cbdad4;background:white;border-radius:15px;padding:24px;margin:0 0 22px}
+.sign-intro h2{font:400 30px Georgia,serif;margin:0 0 9px;color:var(--coast)}
+.sign-intro p{color:#536564;line-height:1.5;margin:0}
+.seasonal-footer{background:var(--coast);color:#edf7f3;text-align:center;padding:26px 16px;margin-top:25px;line-height:1.7}.seasonal-footer a{color:#fff}
+.quote-seasonal{color:#fff;background:var(--sea)}
+.modalTotal{font-size:22px}
+@media(max-width:920px){.collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.collection-grid{grid-template-columns:1fr}.collection-card{min-height:auto;padding:20px}.seasonal-hero{border-radius:13px;padding:32px 22px}.seasonal-hero p{font-size:15px}.seasonal-notice{padding:10px 14px;font-size:13px}.seasonal-actions a{width:100%}.collection-heading,.sign-intro h2{font-size:26px}}
